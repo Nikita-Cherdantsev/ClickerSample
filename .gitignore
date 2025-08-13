@@ -1,11 +1,12 @@
+cat > .gitignore << 'EOF'
 # Roblox / Rojo
 *.rbxl
 *.rbxlx
+*.rbxm
+*.rbxmx
 *.rblx
 *.rblxmx
 *.rbt
-*.rbxm
-*.rbxmx
 
 # Roblox Studio autosaves / temp
 *.lock
@@ -14,10 +15,8 @@
 *.orig
 *.log
 .roblox/*
-RobloxStudio*.dmp
-*.tscn
 
-# OS / Editor
+# OS / Editors
 .DS_Store
 Thumbs.db
 .idea/
@@ -36,3 +35,4 @@ out/
 # Env/Secrets
 .env
 .env.*
+EOF
